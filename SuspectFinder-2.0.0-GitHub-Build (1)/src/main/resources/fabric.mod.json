@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "suspectfinder",
+  "version": "${version}",
+  "name": "SuspectFinder",
+  "description": "A client-side chunk clue scanner with saved findings.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.suspectfinder.SuspectFinderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
